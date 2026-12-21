@@ -1,3 +1,10 @@
+> [!NOTE]
+> **This project is archived.** 👋
+>
+> Laravel now does this out of the box with `$this->confirm()` and the built-in `ConfirmableTrait` for Artisan commands. The code stays here, read-only, for anyone who wants to look back or fork it.
+>
+> A big thank you to everyone who used it, reported issues and contributed over the years. 💛
+
 # Laravel Command Verification
 Makes Artisan Commands prompt the console if it should continue.
 
